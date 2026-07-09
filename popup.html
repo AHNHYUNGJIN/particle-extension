@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>Sparkle Page Settings</title>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <header>
+      <div class="logo-area">
+        <div class="logo-glow"></div>
+        <h1>Sparkle Page</h1>
+      </div>
+      <p class="subtitle">화면에 마법 같은 파티클을 더해보세요</p>
+    </header>
+
+    <!-- Main Switch -->
+    <div class="card switch-card">
+      <span class="card-label">효과 활성화</span>
+      <label class="toggle-switch">
+        <input type="checkbox" id="enable-effect" checked>
+        <span class="slider round"></span>
+      </label>
+    </div>
+
+    <!-- Controls -->
+    <div class="card control-card">
+      <!-- Particle Type -->
+      <div class="control-group">
+        <label for="particle-type" class="group-label">파티클 종류</label>
+        <div class="select-wrapper">
+          <select id="particle-type">
+            <option value="sparkle">✨ 마법 불꽃 (Sparkles)</option>
+            <option value="bubble">🫧 네온 방울 (Bubbles)</option>
+            <option value="heart">💖 하트 폭발 (Heart Burst)</option>
+            <option value="firefly">🌟 반딧불이 (Fireflies)</option>
+            <option value="grid">🕸️ 사이버 격자 (Cyber Grid)</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Color Selection -->
+      <div class="control-group">
+        <label class="group-label">파티클 색상 테마</label>
+        <div class="color-options">
+          <input type="color" id="particle-color" value="#a855f7">
+          <div class="presets">
+            <button class="preset-btn active" data-color="#a855f7" style="background: #a855f7;"></button>
+            <button class="preset-btn" data-color="#3b82f6" style="background: #3b82f6;"></button>
+            <button class="preset-btn" data-color="#10b981" style="background: #10b981;"></button>
+            <button class="preset-btn" data-color="#f43f5e" style="background: #f43f5e;"></button>
+            <button class="preset-btn" data-color="rainbow" style="background: linear-gradient(45deg, #f43f5e, #3b82f6, #10b981);"></button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quantity Slider -->
+      <div class="control-group">
+        <div class="slider-header">
+          <label for="particle-count" class="group-label">파티클 개수</label>
+          <span class="val-display" id="count-val">50</span>
+        </div>
+        <input type="range" id="particle-count" min="10" max="150" value="50" class="custom-slider">
+      </div>
+
+      <!-- Size Slider -->
+      <div class="control-group">
+        <div class="slider-header">
+          <label for="particle-size" class="group-label">파티클 크기</label>
+          <span class="val-display" id="size-val">6px</span>
+        </div>
+        <input type="range" id="particle-size" min="2" max="15" value="6" class="custom-slider">
+      </div>
+
+      <!-- Speed Slider -->
+      <div class="control-group">
+        <div class="slider-header">
+          <label for="particle-speed" class="group-label">움직임 속도</label>
+          <span class="val-display" id="speed-val">5</span>
+        </div>
+        <input type="range" id="particle-speed" min="1" max="10" value="5" class="custom-slider">
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+      <p>Sparkle Page v1.0.0 &copy; 2026</p>
+    </footer>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
